@@ -1,0 +1,32 @@
+p{
+    color:blueviolet;
+    font-size:39px;
+    font-weight:bold;
+    letter-spacing: 13px;
+    border:6px solid burlywood;
+    border-radius:12px;
+    box-shadow: 7px 7px 9px rgba(3, 17, 0, 0.7)
+}
+img{
+    height:300px;
+    width:300px;
+    border: 7px dashed brown;
+    border-radius:20px;
+    box-shadow:5px 5px tpx rgba(0, 0, 0, 0.5)
+}
+
+button{
+    border:3px sold: purple;
+    font-size:40px;
+    background-color:green;
+    button:horer{
+        transform:scape(1.5);
+    background-color:blueviolet;
+}
+body{
+    body{
+        display:flex;
+        justify-content:center;
+        align-items: center;
+        flex-direction:column;
+}
